@@ -1,0 +1,100 @@
+    1  who
+    2  ls
+    3  clear
+    4  ip
+    5  network google.com
+    6  clear
+    7  close
+    8  type Hi
+    9  c;ear
+   10  cat
+   11  whoami
+   12  run steam
+   13  branch
+   14  start steam
+   15  run Steam
+   16  start Steam
+   17  start Slack
+   18  whoami
+   19  open google.com
+   20  cd git
+   21  clear
+   22  cd /c/
+   23  ls Git/ pwd
+   24  cd /c/ Desktop/
+   25  clear
+   26  pwd
+   27  cd /c/Users/mrart/Desktop
+   28  ls git/
+   29  pwd
+   30  clear
+   31  git config --user.name "Artem"
+   32  git config --global user.name "Artem"
+   33  whoami
+   34  git config --global user.email mr.artem246@gmail.com
+   35  cd /c/Users/mrart/Desktop
+   36  ls git/
+   37  PWD
+   38  ls git
+   39  cat
+   40  [200~$ cd /c/Users/mrart/Desktop
+   41  cd /c/Users/mrart/Desktop
+   42  ls git/
+   43  git clone https://github.com/Artemowych/HW_10.git
+   44  cd /c/Users/mrart/Desktop/git
+   45  git clone https://github.com/Artemowych/HW_10.git
+   46  git status
+   47  cd HW_10/
+   48  git status
+   49  touch text_ignore.txt 
+   50  vim .gitignore
+   51  pwd 
+   52  pwd
+   53  vim .gitignore
+   54  cd /c/Users/mrart/Desktop/git
+   55  vim .gitignore
+   56  vim .gitignore
+   57  vim .gitignore
+   58  vim .gitignore
+   59  git status
+   60  cd /c/Users/mrart/Desktop/git
+   61  git status
+   62  git add text_ignore.txt
+   63  ls
+   64  cd /c/Users/mrart/Desktop/git/HW_10
+   65  git status
+   66  git add HW_10
+   67  git status
+   68  nano .gitignore
+   69  nano .gitignore
+   70  git status .gitignore
+   71  git add .gitignore
+   72  git status
+   73  git commit -m "file edited"
+   74  pwd
+   75  touch main_test.txt
+   76  git add main_test.txt 
+   77  git commit -m "new file created"
+   78  git status
+   79  git branch
+   80  git checkout branch_develop
+   81  git checkout -b branch_develop
+   82  git branch
+   83  git checkout branch_develop
+   84  touch develop_test.txt
+   85  git add develop_test.txt 
+   86  git commit -m "new file develop created"
+   87  git status
+   88  nano develop_test.txt 
+   89  git status
+   90  git add develop_test.txt 
+   91  git commit -m "file edit"
+   92  git status
+   93  git branch
+   94  git checkout branch_main
+   95  git checkout main
+   96  git merge main
+   97  git log
+   98  git status
+   99  command_list.csv
+  100  history > command_list.csv
